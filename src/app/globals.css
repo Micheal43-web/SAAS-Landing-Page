@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+
+@theme {
+  --color-black: #171717;
+  --color-green-500: #D1F701;
+  --color-blue-500: #5945FD;
+  --color-gray-600: #f6f7f9;
+  
+}
+
+.cta{
+  background-image: url("./../../public/BG.png");
+}
+
